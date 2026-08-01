@@ -1,0 +1,6 @@
+{
+  "name": "TrackView Security",
+  "description": "Aplikasi pengawasan video remote, pelacakan GPS, galeri rekaman, dan fitur kunci keamanan perangkat tanpa login.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
